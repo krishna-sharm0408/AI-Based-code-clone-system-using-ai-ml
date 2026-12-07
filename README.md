@@ -1,4 +1,4 @@
-# CloneGuard AI — AI-Based Code Clone Detection and Analysis System
+# vexis AI — AI-Based Code Clone Detection and Analysis System
 
 A full-stack Machine Learning and Deep Learning application for detecting and analyzing software code clones, trained on **28,000 real-world Java function pairs** from the **CodeXGLUE BigCloneBench** benchmark.
 
